@@ -16,3 +16,6 @@ coverage/
 __pycache__/
 *.py[cod]
 /.venv/
+
+# Hyperframes preview cache
+.thumbnails/
